@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berkah Ramadhan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌙 Berkah Ramadhan</h1>
+    <p class="subtitle">Tingkatkan Ibadah, Raih Berkah</p>
+
+    <section class="card">
+      <h2>Checklist Ibadah Harian</h2>
+      <div class="checklist">
+        <label><input type="checkbox" class="ibadah" value="sholat"> Sholat 5 Waktu</label>
+        <label><input type="checkbox" class="ibadah" value="tarawih"> Tarawih</label>
+        <label><input type="checkbox" class="ibadah" value="tadarus"> Tadarus</label>
+        <label><input type="checkbox" class="ibadah" value="sedekah"> Sedekah</label>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Tracker Puasa</h2>
+      <input type="number" id="puasa" min="0" max="30" placeholder="Masukkan jumlah hari puasa">
+      <button onclick="updateProgress()">Update</button>
+      <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+      </div>
+      <p id="progressText"></p>
+    </section>
+
+    <section class="card">
+      <h2>Quote Islami</h2>
+      <p id="quote"></p>
+      <button onclick="newQuote()">Quote Baru</button>
+    </section>
+
+    <section class="card">
+      <h2>Catatan Kebaikan</h2>
+      <textarea id="catatan" placeholder="Tulis kebaikan hari ini..."></textarea>
+      <button onclick="saveNote()">Simpan</button>
+      <p id="savedNote"></p>
+    </section>
+
+  </div>
+
+  <footer>
+    M Fahri | TKJ SMKN 1 KOTABARU @2026
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
